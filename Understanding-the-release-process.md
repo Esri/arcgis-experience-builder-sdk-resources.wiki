@@ -8,7 +8,7 @@
 
 ## Experience Builder doc repo
 
-### [Config.yml](/config/config.yml)
+### [Config.yml](https://github.com/ArcGIS/afd-experience-builder-doc/tree/master/config)
 
 * Update the version in the search to the targeted release.
 * Increment the number `en=5` in the `cmsGuideContentFolder` by 1. For example, `exb_dev_guide=en=5=GUID-B8667F66-E9C4-4C3A-873F-182915F78B2E`  will now become `exb_dev_guide=en=6=GUID-B8667F66-E9C4-4C3A-873F-182915F78B2E'. This number can be verified with Brandy Perkins or the current docs lead for the CMS for Experience Builder. 
