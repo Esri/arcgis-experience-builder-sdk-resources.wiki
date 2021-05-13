@@ -19,7 +19,7 @@
 * Update the `version number` and the `month` of the release in the `<section className="sdk-quick-links">`.
 
 ### [What's new](https://github.com/ArcGIS/afd-experience-builder-doc/blob/master/content/guide/whats-new.mdx)
-* We have versioning implemented to track the what's new documents for every release. Under `content/guide` create a new folder for the previous version. For example, if the release is targeting 1.5 create a folder with the name 1.4. Copy the what's new file into this folder and follow this [format](https://github.com/ArcGIS/afd-experience-builder-doc/tree/master/content/guide/1.3).
+* We have versioning implemented to track the what's new documents for every release. Under `content/guide` create a new folder for the previous version. For example, if the release is targeting 1.5 create a folder with the name 1.4. Copy the what's new file into this folder and follow this [format](https://github.com/ArcGIS/afd-experience-builder-doc/blob/master/content/guide/1.3/whats-new.mdx).
 
 ### [Instal guide](https://github.com/ArcGIS/afd-experience-builder-doc/blob/master/content/guide/install-guide.mdx)
 * Update the offline install doc with the latest js API version. 
