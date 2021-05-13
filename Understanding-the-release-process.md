@@ -7,6 +7,7 @@
   * Create a new branch for the next release. 
 
 ## Experience Builder doc repo
+* Create a new branch off master and call it exb1.5-preview. This will allow you to view your changes every time a commit is made. This build process happens automatically unless there is an error. Here is an example of the URL format https://exb1-5-preview.sites.afd.arcgis.com/experience-builder/sample-code.
 
 ### [Config.yml](https://github.com/ArcGIS/afd-experience-builder-doc/tree/master/config)
 
