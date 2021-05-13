@@ -34,7 +34,7 @@
 * Junshan Liu provides the updated build for the developer doc. Make sure this is updated with the targeted release.  
 
 ### Local doc file
-* Once all changes have been finalized and the samples are complete. The next step is to build the local doc of the developer site and deliver it to the release team. These instructions can be found here https://github.com/ArcGIS/afd-experience-builder-doc#starting-the-site-locally. The command to build the site locally is `npm run build:standalone`. This will produce a zip file of the developer doc in your local repo. T**his process should be complete no later than Monday the week of the release. **
+* Once all changes have been finalized and the samples are complete. The next step is to build the local doc of the developer site and deliver it to the release team. These instructions can be found here https://github.com/ArcGIS/afd-experience-builder-doc#starting-the-site-locally. The command to build the site locally is `npm run build:standalone`. This will produce a zip file of the developer doc in your local repo. **This process should be complete no later than Monday the week of the release. **
 
 ### Merge branch to master
 * The last step is to merge the preview branch with master. Once this is merged and the daily build has run, you can find the build here https://master.sites.afd.arcgis.com/experience-builder. Confirm the build with the developer website team.  
